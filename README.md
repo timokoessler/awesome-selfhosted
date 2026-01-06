@@ -1,7 +1,7 @@
 # My Awesome-Selfhosted List 😎
 
 This list contains selfhosted tools that I use or have used myself (private and at work).
-I do not take any responsibility for the security of the listed software and for any damage that may occur.
+I do not take any responsibility for the security of the listed software and for any damage that may occur. Tools that I do not use myself anymore might still be listed but are sometimes removed over time.
 
 ## Table of contents
 
@@ -20,7 +20,6 @@ I do not take any responsibility for the security of the listed software and for
 
 ### Analytics
 
-- [Aptabase](https://aptabase.com/ "Aptabase") - Open Source alternative to Google Firebase Analytics. ([Source](https://github.com/aptabase/aptabase "Source"))
 - [Umami](https://umami.is/ "Umami") - A simple, privacy-focused web analytics solution ([Source](https://github.com/mikecao/umami "Source"))
 
 ### Communication 📬
@@ -36,8 +35,8 @@ I do not take any responsibility for the security of the listed software and for
 
 ### Monitoring & Status ✅
 
-- [Grafana](https://grafana.com/ "Grafana") - Create awesome graphical dashboards of data from different sources [(Source)](https://github.com/grafana/grafana "Source")
-- [Netdata](https://www.netdata.cloud/ "Netdata") - Real-time performance and health monitoring for your infrastructure [(Source)](https://github.com/netdata/netdata "Source")
+- [Beszel](https://beszel.dev/ "Beszel") - Lightweight and modern server monitoring tool ([Source](https://github.com/henrygd/beszel "Source"))
+- [Grafana](https://grafana.com/ "Grafana") - Create awesome graphical dashboards of data from different sources ([Source](https://github.com/grafana/grafana "Source"))
 - [Uptime Kuma](https://github.com/louislam/uptime-kuma "Uptime Kuma") - A self-hosted monitoring tool like "Uptime Robot"
 
 ### Password Managers 🔑
@@ -47,18 +46,18 @@ I do not take any responsibility for the security of the listed software and for
 ### Security 🛡️
 
 - [CrowdSec](https://crowdsec.net/ "CrowdSec") - Modern Intrusion Prevention System with crowdsourced IP blacklist - a great alternative to Fail2ban ([Source](https://github.com/crowdsecurity/crowdsec "Source")) ⭐
+- [Pocket ID](https://pocket-id.org/ "Pocket ID") - Modern OIDC provider with passwordless login support ([Source](https://github.com/pocket-id/pocket-id) "Source")) 🔐
 
 ### Smart Home 🏠
 
 - [Home Assistant](https://www.home-assistant.io "Home Assistant") - Open source home automation platform ([Source](https://github.com/home-assistant/core "Source"))
-- [Node-RED](https://nodered.org/ "Node-RED") - Low code Smart Home automation using Web-UI ([Source](https://github.com/node-red/node-red "Source"))
+- [Node-RED](https://nodered.org/ "Node-RED") - Low code Smart Home automation ([Source](https://github.com/node-red/node-red "Source"))
 
 ### Software Development
 
 - [Gitea](https://about.gitea.com "Gitea") - Simple, self-hostable Git repository management with a great container and package registry ([Source](https://github.com/go-gitea/gitea "Source")) 🫖
 - [Gitlab CE](https://about.gitlab.com/ "Gitlab CE") - Git repository management with Issues, Container Registry CI/CD ... ([Source](https://gitlab.com/gitlab-org/gitlab-foss/ "Source"))
 - [GitLab Runner](https://docs.gitlab.com/runner/ "GitLab Runner") - For running Gitlabs CI/CD jobs ([Source](https://gitlab.com/gitlab-org/gitlab-runner "Source"))
-- [Sentry](https://sentry.io/ "Sentry") - Application Performance Monitoring & Error Tracking ([Source](https://github.com/getsentry/sentry "Source"))
 
 ### VPN & Tunnel
 
@@ -67,7 +66,6 @@ I do not take any responsibility for the security of the listed software and for
 
 ### Other
 
-- [acme.sh](https://github.com/acmesh-official/acme.sh "acme.sh") - Linux shell script for issuing and renewing ssl certs with support for Letsencrypt wildcard certs
 - [borgmatic](https://torsion.org/borgmatic/ "borgmatic") - Simple, configuration-driven backup software for Linux ([Source](https://github.com/borgmatic-collective/borgmatic "Source"))
 - [Budibase](https://budibase.com "Budibase") - Low code platform for creating internal tools ([Source](https://github.com/Budibase/budibase "Source"))
 - [Homer](https://github.com/bastienwirtz/homer "Homer") - A simple static homepage for your apps 🍩
