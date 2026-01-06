@@ -46,7 +46,7 @@ I do not take any responsibility for the security of the listed software and for
 ### Security 🛡️
 
 - [CrowdSec](https://crowdsec.net/ "CrowdSec") - Modern Intrusion Prevention System with crowdsourced IP blacklist - a great alternative to Fail2ban ([Source](https://github.com/crowdsecurity/crowdsec "Source")) ⭐
-- [Pocket ID](https://pocket-id.org/ "Pocket ID") - Modern OIDC provider with passwordless login support ([Source](https://github.com/pocket-id/pocket-id) "Source")) 🔐
+- [Pocket ID](https://pocket-id.org/ "Pocket ID") - Modern OIDC provider with passwordless login support ([Source](https://github.com/pocket-id/pocket-id "Source")) 🔐
 
 ### Smart Home 🏠
 
